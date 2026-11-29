@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk">
+<?xml version="1.0" encoding="utf-8"?><Project Sdk="Microsoft.NET.Sdk">
   <Import Project="..\RimWorld17.props" />
   <PropertyGroup>
     <AssemblyName>LCAnimationStudio</AssemblyName>
@@ -8,11 +8,13 @@
     <Compile Include="Bootstrap\LCAnimationStudioMod.cs" />
     <Compile Include="Bootstrap\AnimationStudioSettings.cs" />
     <Compile Include="Model\AnimationEditSession.cs" />
+    <Compile Include="Model\AnimationMarkerType.cs" />
     <Compile Include="Model\AnimationMarker.cs" />
     <Compile Include="Model\EditableKeyframe.cs" />
     <Compile Include="Model\EditableNodeTrack.cs" />
     <Compile Include="Model\UndoRedoStack.cs" />
     <Compile Include="Runtime\PreviewAnimationFactory.cs" />
+    <Compile Include="Runtime\WatchedFileState.cs" />
     <Compile Include="Runtime\AnimationFileWatcher.cs" />
     <Compile Include="Runtime\AnimatedGifEncoder.cs" />
     <Compile Include="Runtime\ContactSheetExporter.cs" />
@@ -23,6 +25,7 @@
     <Compile Include="Serialization\AnimationProjectMetadataSerializer.cs" />
     <Compile Include="Serialization\AnimationProjectValidator.cs" />
     <Compile Include="Serialization\ProjectPathResolver.cs" />
+    <Compile Include="Serialization\ValidationSeverity.cs" />
     <Compile Include="Serialization\ValidationIssue.cs" />
     <Compile Include="UI\Window_LCAnimationStudio.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />

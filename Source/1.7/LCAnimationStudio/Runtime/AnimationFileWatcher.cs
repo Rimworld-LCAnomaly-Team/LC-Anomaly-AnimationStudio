@@ -3,13 +3,6 @@ using System.IO;
 
 namespace LCAnimationStudio.Runtime
 {
-    public enum WatchedFileState
-    {
-        None,
-        Changed,
-        Conflict
-    }
-
     public sealed class AnimationFileWatcher : IDisposable
     {
         private readonly object sync = new object();

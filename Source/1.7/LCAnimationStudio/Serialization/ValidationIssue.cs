@@ -1,11 +1,5 @@
 namespace LCAnimationStudio.Serialization
 {
-    public enum ValidationSeverity
-    {
-        Warning,
-        Error
-    }
-
     public sealed class ValidationIssue
     {
         public ValidationIssue(ValidationSeverity severity, string filePath, string defName, string trackName, int? tick, string message)

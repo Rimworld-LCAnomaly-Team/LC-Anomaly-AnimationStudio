@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+ArtSource/**/*.png binary
+ArtSource/TextureIndex.tsv text eol=lf
+1.7/LCAtlas.tsv text eol=lf
